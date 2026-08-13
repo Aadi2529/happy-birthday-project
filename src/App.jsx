@@ -1,5 +1,6 @@
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/layout/Navbar.jsx';
 import Footer from './components/layout/Footer.jsx';
 import MusicPlayer from './components/birthday/MusicPlayer.jsx';
@@ -39,6 +40,7 @@ export default function App() {
 
       <MusicPlayer />
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }
